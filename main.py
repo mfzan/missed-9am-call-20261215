@@ -7,10 +7,16 @@ install updates and the phone joined in solidarity.
 
 import os
 
-TEXT = (
-    "I was awake at 8:40 — then my laptop chose that moment to install "
-    "updates, and my phone joined in solidarity."
-)
+SETUP = "I was awake at 8:40 — then my laptop chose that moment to install "
+TWIST = "updates, and my phone joined in solidarity."
+
+
+def build_entry() -> str:
+    """Assemble the excuse: awake on time, betrayed by updates."""
+    return SETUP + TWIST
+
+
+TEXT = build_entry()
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
